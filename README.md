@@ -219,3 +219,18 @@ PDF 导出已实测 Markdown 示例文档、富文本文档与 22 节长文档�
 - JSONPath 查询支持属性、数组下标、通配符 `*`、递归下沉 `..`、切片与联合下标；不支持过滤表达式 `[?(...)]` 和脚本求值。
 - JSON 数组处理支持排序、按字段去重、条件过滤、字段提取、扁平化与分组统计；字段路径使用 `a.b` 形式，数组元素为对象时可对整项或指定字段操作。
 - CSV / JSON 转换支持双向转换，可配置分隔符、表头与输出列；嵌套对象或数组会序列化为 JSON 字符串写入单元格。
+
+---
+
+## 9. 开源许可与第三方组件
+
+本项目由作者编写的代码与文档采用 **MIT License** 授权，全文见 [LICENSE](LICENSE)。
+
+`public/cyberchef/` 目录下的 **CyberChef v11.6.0** 是第三方开源项目，版权归 Crown Copyright 所有，
+采用 **Apache License 2.0** 授权，按官方发布原样保存、未修改源码，**不适用本项目的 MIT 许可**。
+其许可证全文见 [public/cyberchef/LICENSE](public/cyberchef/LICENSE)，本仓库的根 LICENSE 不覆盖该目录。
+
+第三方组件的完整声明（版本、来源、许可、修改说明与商标说明）见
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
+
+> 本项目与 GCHQ、CyberChef 官方无隶属或背书关系；「CyberChef」为其权利人商标。
