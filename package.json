@@ -1,0 +1,50 @@
+{
+  "name": "tester-workbench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "测试工程师个人工作台：SPA + 单进程 Node + SQLite",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "dev": "node server/index.mjs",
+    "start": "node server/index.mjs --prod",
+    "start:https": "node server/index.mjs --prod --https",
+    "dev:https": "node server/index.mjs --https",
+    "cert": "powershell -ExecutionPolicy Bypass -File scripts/make-cert.ps1",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "node server/index.mjs --prod",
+    "test:vectors": "node --experimental-strip-types tests/vectors.mjs",
+    "test:api": "node tests/api-smoke.mjs",
+    "test:perf": "node tests/perf.mjs"
+  },
+  "dependencies": {
+    "@tiptap/extension-image": "3.33.0",
+    "@tiptap/extension-placeholder": "^3.33.0",
+    "@tiptap/pm": "^3.33.0",
+    "@tiptap/react": "^3.33.0",
+    "@tiptap/starter-kit": "^3.33.0",
+    "jsqr": "^1.4.0",
+    "lucide-react": "^1.70.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "simple-mind-map": "^0.14.0-fix.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "autoprefixer": "^10.6.2",
+    "postcss": "^8.5.32",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.7"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "$comment": "复制为 server.config.json 后按需修改；本文件只是模板，敏感口令不要提交。",
+  "host": "127.0.0.1",
+  "port": 5000,
+  "tls": {
+    "enabled": false,
+    "pfx": "data/certs/workbench.pfx",
+    "passphrase": "workbench",
+    "port": 5443,
+    "redirectPort": 5000,
+    "redirect": true,
+    "hstsMaxAge": 15552000,
+    "minVersion": "TLSv1.2"
+  }
+}
